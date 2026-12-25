@@ -94,22 +94,22 @@ X83C 的手动模式由风量命令进入。真机对模式命令值 4 和 5 均
 因此本项目不会把“极净”伪装成已支持的 X83C 模式；“极速”是另一个可
 持续运行的模式。
 
-## 通过 HACS 安装
+## 安装
+
+<!-- ha-marketplace:exclude-start -->
+[![在 Home Assistant Marketplace 中打开](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=songjingcn&repository=ha-352air-legacy-local&category=integration)
 
 当前作为自定义仓库安装：
 
-1. 在 HACS 打开“集成”。
-2. 右上角菜单选择“自定义存储库”。
-3. 添加：
+- **Home Assistant 2026.11 及更新版本**：设置 → Marketplace → 从链接添加
+  `https://github.com/songjingcn/ha-352air-legacy-local`（需管理员权限和 GitHub 连接），
+  然后安装 **352 Air Legacy Local**。
+- **Home Assistant 2026.10 及更早版本**：在 HACS 打开“集成” → 右上角菜单选择“自定义存储库”
+  → 添加上述同一地址，类别选择“集成”，下载 **352 Air Legacy Local**。
 
-   ```text
-   https://github.com/jack16683/ha-352air-legacy-local
-   ```
-
-4. 类别选择“集成”，下载 **352 Air Legacy Local**。
-5. 重启 Home Assistant。
-6. 进入“设置 → 设备与服务 → 添加集成”，搜索
-   **352 Air Legacy Local**。
+重启 Home Assistant 后，进入“设置 → 设备与服务 → 添加集成”，搜索
+**352 Air Legacy Local**。
+<!-- ha-marketplace:exclude-end -->
 
 自动发现会列出有效响应的设备。旧 Air 设备需要确认零售型号；
 Life 设备需要确认连接状态及可选实验功能的范围。

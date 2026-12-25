@@ -111,21 +111,24 @@ On X83C, setting a speed enters manual mode. The verified unit ignored mode
 command values 4 and 5, so this project does not expose an unverified
 “deep-clean” preset as if it worked. Turbo is a separate persistent mode.
 
-## Install with HACS
+## Installation
 
-1. Open **HACS → Integrations**.
-2. Open the top-right menu and select **Custom repositories**.
-3. Add:
+<!-- ha-marketplace:exclude-start -->
+[![Open your Home Assistant instance and open a repository in the Marketplace.](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=songjingcn&repository=ha-352air-legacy-local&category=integration)
 
-   ```text
-   https://github.com/jack16683/ha-352air-legacy-local
-   ```
+Install as a custom repository:
 
-4. Select the **Integration** category and download
-   **352 Air Legacy Local**.
-5. Restart Home Assistant.
-6. Open **Settings → Devices & services → Add integration** and search for
-   **352 Air Legacy Local**.
+- **Home Assistant 2026.11 and newer**: **Settings → Marketplace → Add from link**,
+  paste `https://github.com/songjingcn/ha-352air-legacy-local`
+  (requires administrator access and a GitHub connection), then install
+  **352 Air Legacy Local**.
+- **Home Assistant 2026.10 and older**: **HACS → Integrations → Custom repositories**,
+  add the same URL with the **Integration** category, then download
+  **352 Air Legacy Local**.
+
+Restart Home Assistant, then open **Settings → Devices & services → Add integration**
+and search for **352 Air Legacy Local**.
+<!-- ha-marketplace:exclude-end -->
 
 Discovery lists devices with valid replies. Legacy Air devices require model
 confirmation; Life devices require confirmation of their experimental scope.
